@@ -1,12 +1,15 @@
 name: Hello Flow
 
 on:
+  workflow_dispatch:
+
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2-59/5 * * * *'
 
 jobs:
   first-job:
     runs-on: ubuntu-latest
+
     steps:
       - name: Diga oi
         run: echo "Hello World!"
